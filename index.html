@@ -2,469 +2,331 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title>CAIR</title>
-    <!--Stylesheet-->
-    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAIR — Canyon AI Research Lab</title>
+    <meta name="description" content="Canyon AI Research Lab (CAIR) gives students the environment to learn, research and build AI projects together.">
+    <meta name="theme-color" content="#150c25">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+
     <!--Fonts-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <!--Bootstrap-->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-    <!--Favicon-->
-    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
-    <!--Owl Carousel--> 
-    <link rel="stylesheet" href="owl.carousel.min.css ">
-    <!--icons-->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!--Icons-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!--Stylesheet-->
+    <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 
-</div>    
-    <!--Particle BG-->
-    <div class="container-fluid" id="particles-js"></div>
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js" crossorigin="anonymous"></script>
-
-
     <!--Header-->
-        <div class="row fixed-top header mx-auto">
-        <!--Nav-->
-            <nav class="navbar navbar-expand-lg py-3">
-                <a class="navbar-brand ms-3 ms-md-5" href="#"><img class="logo" src="images/whiteLogo.png" alt=""></a>
-                <button class="navbar-toggler ml-auto me-3 navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                  <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse justify-content-end me-4" id="navbarNav">
-                  <ul class="navbar-nav ms-3 mt-3 ms-lg-0 mt-lg-0">
-                    <li class="nav-item active">
-                      <a class="nav-link" href="#particles-js">Home</a>
-                    </li>
-                    <li class="nav-item">
-                      <a class="nav-link" href="#projects">Projects</a>
-                    </li>
-                    <li class="nav-item">
-                      <a class="nav-link" href="#connect">Connect</a>
-                    </li>
-                    <!--
-                    <li class="nav-item">
-                        <a class="nav-link" href="#connect">Events</a>
-                      </li>
-                    -->
-                    
-                    <li class="nav-item">
-                        <a class="nav-link" href="#readinglist">Reading List</a>
-                      </li>
-                      <li class="nav-item">
-                        <a class="nav-link" href="#leadership">Leadership</a>
-                      </li>
-                  </ul>
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="#top" aria-label="CAIR home"><img src="images/whiteLogo.png" alt="CAIR"></a>
+            <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+            <nav aria-label="Main">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#connect">Connect</a></li>
+                    <li><a href="#readinglist">Reading List</a></li>
+                    <li><a href="#leadership">Leadership</a></li>
+                    <li><a class="nav-cta" href="https://forms.gle/1vcKN7GQYzRWtrHHA" target="_blank" rel="noopener">Join</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!--Hero-->
+        <section class="hero">
+            <div id="particles-js"></div>
+            <div class="hero-content">
+                <h1 style="margin-top: 4rem !important">Canyon AI Research Lab</h1>
+                <p class="hero-sub">A student community for learning, researching and building AI, together.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="https://forms.gle/1vcKN7GQYzRWtrHHA" target="_blank" rel="noopener">Join now <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    <a class="btn btn-ghost" href="#projects">See our projects</a>
                 </div>
-              </nav>  
+            </div>
+        </section>
+
+        <!--About-->
+        <section class="section" id="about">
+            <div class="container about-grid">
+                <div class="about-text">
+                    <span class="section-label">About us</span>
+                    <h2>Where students explore AI together</h2>
+                    <p>CAIR's mission is to give students the best environment possible to learn and collaborate on AI-related endeavors. Our goal is to create an atmosphere that fosters personal research and also encourages collaborative efforts, allowing our members to network, explore, and innovate together within the realm of AI.</p>
+                </div>
+                <div class="pillars">
+                    <div class="pillar">
+                        <span class="pillar-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></span>
+                        <div>
+                            <h3>Learn</h3>
+                            <p>Build real skills in machine learning, robotics and computer vision.</p>
+                        </div>
+                    </div>
+                    <div class="pillar">
+                        <span class="pillar-icon"><i class="fas fa-flask" aria-hidden="true"></i></span>
+                        <div>
+                            <h3>Research</h3>
+                            <p>Pursue your own research with support from peers and faculty advisors.</p>
+                        </div>
+                    </div>
+                    <div class="pillar">
+                        <span class="pillar-icon"><i class="fas fa-people-group" aria-hidden="true"></i></span>
+                        <div>
+                            <h3>Collaborate</h3>
+                            <p>Network, explore and innovate alongside other members on team projects.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Partner / tool logos (list duplicated for a seamless loop)-->
+        <div class="logo-strip" aria-label="Technologies and partners">
+            <div class="logo-track">
+                <img src="images/Nvidia.png" alt="NVIDIA">
+                <img src="images/GitLab.png" alt="GitLab">
+                <img src="images/PyTorch.png" alt="PyTorch">
+                <img src="images/Jupyter.png" alt="Jupyter">
+                <img src="images/ArchLinux.png" alt="Arch Linux">
+                <img src="images/Meta.png" alt="Meta">
+                <img src="images/Nvidia.png" alt="" aria-hidden="true">
+                <img src="images/GitLab.png" alt="" aria-hidden="true">
+                <img src="images/PyTorch.png" alt="" aria-hidden="true">
+                <img src="images/Jupyter.png" alt="" aria-hidden="true">
+                <img src="images/ArchLinux.png" alt="" aria-hidden="true">
+                <img src="images/Meta.png" alt="" aria-hidden="true">
+            </div>
         </div>
 
-    <!--Title-->
-        <div class="container container-head text-center">
-            <div class="row align-items-center">
-                <div class="col-12 col-lg-8 mx-auto title-head ">
-                   <strong><h1 class="display-4 fw-bold headingText">Canyon AI Research Lab</h1></strong> 
-
-                   <button class="joinBtn"><a href="https://forms.gle/1vcKN7GQYzRWtrHHA" target="_blank" class="joinText">Join now</a></button>
-                </div>
-            </div>
-        </div>
-
-        <!--About Section only-->
-        <div class="align">
-            <div class="container main">
-                <div class="row">
-                    <div class="mt-5 col-12 text-start">
-
-                        <h2>About Us</h2>
-                        <p class="pt-3">
-                        CAIR's mission is to give students the best environment possible to learn and collaborate on AI-related endeavors. Our goal is to create an atmosphere that fosters personal research and also encourages collaborative efforts, allowing our members to network, explore, and innovate together within the realm of AI.
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <!--Test Slideshow-->
-            <div class="my-5 mx-auto">
-                <div class="owl-carousel owl-theme banner">
-                    <div class="mx-5 mt-4">
-                        <img class="mx-auto d-block" src="images/Nvidia.png" alt="">
-                    </div>
-                    <div class="mx-5 mt-4">
-                        <img class="mx-auto d-block" src="images/GitLab.png" alt=""> 
-                    </div>                  
-                    <div class="mx-5 mt-4">
-                        <!--NumPy-->
-                        <img class="mx-auto d-block" src="images/PyTorch.png" alt="">
-                    </div>                       
-                    <div class="mx-5 mt-4">
-                        <!--Jupyter-->
-                        <img class="mx-auto d-block" src="images/Jupyter.png" alt="">
-                    </div>                   
-                    <div class="mx-5 mt-4">
-                        <!--Linux-->
-                        <img class="mx-auto d-block" src="images/ArchLinux.png" alt="">
-                    </div>
-                    <div class="mx-5 mt-4" id="projects">
-                        <!--Deepspeed-->
-                        <img class="mx-auto d-block" src="images/Meta.png" alt="">                   
-                    </div>
-                </div>
-            </div>
-
-
-            <!--Main content-->
+        <!--Projects-->
+        <section class="section" id="projects">
             <div class="container">
-                <div class="row mx-auto main">
-                    <div class="col mt-4">
-                        <h2 class="">Projects</h2>
-                        <p>Our Software</p>
+                <div class="section-head">
+                    <span class="section-label">Projects</span>
+                    <h2>What we're building</h2>
+                    <p>Student-led software and hardware projects, from brain-computer interfaces to autonomous robots.</p>
+                </div>
 
-                        <div class="row">
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                                <a href="https://aigcu.github.io/BCI-website/" class="project-card-link">
-                                    <div class="project-card">
-                                        <h5 class="project-card-title">Wheelchair</h5>
-                                        <p class="project-card-desc">A mind-controlled wheelchair using EEG to aid those with conditions like ALS or stroke.</p>
-                                        <span class="project-card-more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                                <a href="https://aigcu.github.io/BCI-website/" class="project-card-link">
-                                    <div class="project-card">
-                                        <h5 class="project-card-title">Thought-to-Text (BCI)</h5>
-                                        <p class="project-card-desc">An AI model translating brain activity via EEG into text for those who have lost speech.</p>
-                                        <span class="project-card-more">Learn more <i class="fas fa-arrow-right"></i></span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                                <a href="https://aigcu.github.io/antivirus-website/" class="project-card-link">
-                                    <div class="project-card">
-                                        <h5 class="project-card-title">AI Powered Antivirus</h5>
-                                        <p class="project-card-desc">An AI antivirus that learns to identify malicious files amid rising malware threats.</p>
-                                        <span class="project-card-more">Learn more <i class="fas fa-arrow-right"></i></span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                                <a href="https://aigcu.github.io/VSiD-website/" class="project-card-link">
-                                    <div class="project-card">
-                                        <h5 class="project-card-title">VSiD</h5>
-                                        <p class="project-card-desc">Object detection system analyzing hand gestures from ~50 ft away to automate student surveys.</p>
-                                        <span class="project-card-more">Learn more <i class="fas fa-arrow-right"></i></span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                                <a href="https://aigcu.github.io/AIM-Website/" class="project-card-link">
-                                    <div class="project-card">
-                                        <h5 class="project-card-title">AIM</h5>
-                                        <p class="project-card-desc">An autonomous robot using image-based navigation to deliver food across campus.</p>
-                                        <span class="project-card-more">Learn more <i class="fas fa-arrow-right"></i></span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                                <a href="https://aigcu.github.io/Drone-Swarm-Website/" class="project-card-link">
-                                    <div class="project-card">
-                                        <h5 class="project-card-title">Drone Swarm</h5>
-                                        <p class="project-card-desc">Autonomous drone swarm with imaging and IoT integration for precision agriculture.</p>
-                                        <span class="project-card-more">Learn more <i class="fas fa-arrow-right"></i></span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                                <a href="https://aigcu.github.io/Nursing-Simulator-Website/" class="project-card-link">
-                                    <div class="project-card">
-                                        <h5 class="project-card-title">Nursing Simulator</h5>
-                                        <p class="project-card-desc">A mobile simulator for GCU nursing students to reinforce clinical coursework.</p>
-                                        <span class="project-card-more">Learn more <i class="fas fa-arrow-right"></i></span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                                <a href="https://aigcu.github.io/luke-skywalker-hand-website/" class="project-card-link">
-                                    <div class="project-card">
-                                        <h5 class="project-card-title">Luke Skywalker Hand</h5>
-                                        <p class="project-card-desc">A robotic prosthetic hand with sensory feedback for a complete hand replacement.</p>
-                                        <span class="project-card-more">Learn more <i class="fas fa-arrow-right"></i></span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                                <a href="https://aigcu.github.io/BCI-website/" class="project-card-link">
-                                    <div class="project-card">
-                                        <h5 class="project-card-title">ASL Interpreter</h5>
-                                        <p class="project-card-desc">Computer vision app enabling two-way communication between ASL and spoken language.</p>
-                                        <span class="project-card-more">Learn more <i class="fas fa-arrow-right"></i></span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                                <a href="https://aigcu.github.io/Quantum-Website/" class="project-card-link">
-                                    <div class="project-card">
-                                        <h5 class="project-card-title">Quantum Computing Research</h5>
-                                        <p class="project-card-desc">Exploring quantum computing and developing a foundations course for GCU students.</p>
-                                        <span class="project-card-more">Learn more <i class="fas fa-arrow-right"></i></span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                                <a href="https://aigcu.github.io/EEG-Game-Website/" class="project-card-link">
-                                    <div class="project-card">
-                                        <h5 class="project-card-title">Brain Game (Capstone)</h5>
-                                        <p class="project-card-desc">Open-source middleware bridging Emotiv EEG hardware to Unity — enabling thought-controlled gaming for people with physical disabilities.</p>
-                                        <span class="project-card-more">Learn more <i class="fas fa-arrow-right"></i></span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                              <a href="https://aigcu.github.io/Parking-Website/" class="project-card-link">
-                                <div class="project-card">
-                                  <h5 class="project-card-title">Pulse Smart Parking</h5>
-                                  <p class="project-card-desc">Servicing users to quickly and easily pay for parking at their favorite events.</p>
-                                  <span class="project-card-more">Learn more <i class="fas fa-arrow-right"></i></span>
-                                </div>
-                              </a>
-                            </div>
-                            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                              <a href="https://aigcu.github.io/Grocery-Store-Website/" class="project-card-link">
-                                <div class="project-card">
-                                  <h5 class="project-card-title">Automated Grocery Store</h5>
-                                  <p class="project-card-desc">An Automated Grocery Store for students to purchase groceries remotely and have them ready for pick-up.</p>
-                                  <span class="project-card-more">Learn more <i class="fas fa-arrow-right"></i></span>
-                                </div>
-                              </a>
-                            </div>
-                        </div>
-                    
-                        <h2 class="pt-5" id="connect">Connect</h2>
-                        <p>Connect with us here</p>
-                        <div class="pt-3">
-                            <p><strong>Discord: </strong><a href="https://discord.gg/ErnMWUP36E" target="_blank" style="color:#7933e1; text-decoration: none;"> CAIR</a></p>
-                            <p><strong>Instagram: </strong> <a href="https://www.instagram.com/cairgcu/" target="_blank" style="text-decoration: none; color: #7933e1">@CAIRGCU</a></p>
-                            <p><strong>Linkedin: </strong><a href="https://www.linkedin.com/company/cair-canyon-artificial-intelligence-research/" style="text-decoration: none; color: #7933e1" target="_blank"> @CAIR</a></p>
-                            <p><strong>Email: </strong> <a href="mailto:help@aigcu.org" style="text-decoration: none; color: #7933e1">help@aigcu.org</a></p>
-                        </div>
-                        <!--
-                        <div class="pt-4">
-                            <h2 class="mt-4" id="events">Upcoming Events</h2>
-                            <div class="card w-100 mb-3 eventCards p-3 mt-5">
-                                <div class="card-body">
-                                  <h5 class="eventCards"><strong><a href="https://docs.google.com/forms/d/e/1FAIpQLSeWWycMl-KZif5Us6Vo_ILKfeoyygNZkCi9DO4AqbFpdDoowg/viewform" style="color: white" target="_blank">Intro to Python Workshop</a></strong></h5>
-                                  <p class="eventCards">Monday, September 23 3:00 PM - 4:30 PM</p>
-                                  <span>
-                                    <i class='fas fa-map-marker-alt' style='font-size:20px;color:white'></i>
-                                    CCE
-                                  </span>
-                                  
-                                </div>
-                              </div>
-                              <div class="card w-100 mb-3 mt-4 eventCards p-3">
-                                <div class="card-body">
-                                  <h5 class="eventCards"><a href="https://forms.gle/R15tL63xARWdCBnS9" target="_blank" style="color:white"><strong>GitLab Industry Seminar</strong></a></h5>
-                                  <p class="eventCards">Wednesday, October 2 5:00 PM - 6:30 PM</p>
-                                  <span>
-                                    <i class='fas fa-map-marker-alt' style='font-size:20px;color:white'></i>
-                                    CCE
-                                  </span>
-                                </div>
-                              </div>
-                              <div class="card w-100 mb-3 mt-4 eventCards p-3">
-                                <div class="card-body">
-                                  <h5 class="eventCards"><strong>Google AI Workshop</strong></h5>
-                                  <p class="eventCards">TBD</p>
-                                  <span>
-                                    <i class='fas fa-map-marker-alt' style='font-size:20px;color:white'></i>
-                                    CCE
-                                  </span>
-                                </div>
-                              </div>
-                              <div class="card w-100 mb-3 mt-4 eventCards p-3">
-                                <div class="card-body">
-                                  <h5 class="eventCards"><strong>Introduction to ML Workshop</strong></h5>
-                                  <p class="eventCards">TBD</p>
-                                  <span>
-                                    <i class='fas fa-map-marker-alt' style='font-size:20px;color:white'></i>
-                                    CCE
-                                  </span>
-                                </div>
-                              </div>
-                              <div class="card w-100 mb-3 mt-4 eventCards p-3">
-                                <div class="card-body">
-                                  <h5 class="eventCards"><strong>Comprehensive Python Workshop</strong></h5>
-                                  <p class="eventCards">TBD</p>
-                                  <span>
-                                    <i class='fas fa-map-marker-alt' style='font-size:20px;color:white'></i>
-                                    CCE
-                                  </span>
-                                </div>
-                              </div>
-                              <div class="card w-100 mb-3 mt-4 eventCards p-3">
-                                <div class="card-body">
-                                  <h5 class="eventCards"><strong>ML and Scientific Computing Workshop</strong></h5>
-                                  <p class="eventCards">TBD</p>
-                                  <span>
-                                    <i class='fas fa-map-marker-alt' style='font-size:20px;color:white'></i>
-                                    CCE
-                                  </span>
-                                </div>
-                              </div>
-                              <div class="card w-100 mb-3 mt-4 eventCards p-3">
-                                <div class="card-body">
-                                  <h5 class="eventCards"><strong>CAIR Showcase</strong></h5>
-                                  <p class="eventCards">TBD</p>
-                                  <span id="readinglist">
-                                    <i class='fas fa-map-marker-alt' style='font-size:20px;color:white'></i>
-                                    CCE
-                                  </span>
-                                </div>
-                              </div>
-                            
-                            <script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
-                            <div class="elfsight-app-d269f029-d43b-4ee4-befd-1cc757610e2d" data-elfsight-app-lazy></div>                    
-                          
-                          </div>
-                        </div>
-                        
-                        <div class="col text-center">
-                            <img src="images/graph.avif" class="graph">
-                        </div>
-                        
-                    </div>
-                  -->
-                      
-                        
-    
-                <!--Reading List-->
-                <div class="container">
-                    <h2 class="pt-5 main" id="readinglist">Reading List</h2>
-                <div class="col pt-4 mx-auto">
+                <div class="card-grid">
+                    <a class="project-card" href="https://aigcu.github.io/BCI-website/">
+                        <h3>Wheelchair</h3>
+                        <p>A mind-controlled wheelchair using EEG to aid those with conditions like ALS or stroke.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="project-card" href="https://aigcu.github.io/BCI-website/">
+                        <h3>Thought-to-Text (BCI)</h3>
+                        <p>An AI model translating brain activity via EEG into text for those who have lost speech.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="project-card" href="https://aigcu.github.io/antivirus-website/">
+                        <h3>AI Powered Antivirus</h3>
+                        <p>An AI antivirus that learns to identify malicious files amid rising malware threats.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="project-card" href="https://aigcu.github.io/VSiD-website/">
+                        <h3>VSiD</h3>
+                        <p>Object detection system analyzing hand gestures from ~50 ft away to automate student surveys.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="project-card" href="https://aigcu.github.io/AIM-Website/">
+                        <h3>AIM</h3>
+                        <p>An autonomous robot using image-based navigation to deliver food across campus.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="project-card" href="https://aigcu.github.io/Drone-Swarm-Website/">
+                        <h3>Drone Swarm</h3>
+                        <p>Autonomous drone swarm with imaging and IoT integration for precision agriculture.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="project-card" href="https://aigcu.github.io/Nursing-Simulator-Website/">
+                        <h3>Nursing Simulator</h3>
+                        <p>A mobile simulator for GCU nursing students to reinforce clinical coursework.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="project-card" href="https://aigcu.github.io/luke-skywalker-hand-website/">
+                        <h3>Luke Skywalker Hand</h3>
+                        <p>A robotic prosthetic hand with sensory feedback for a complete hand replacement.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="project-card" href="https://aigcu.github.io/BCI-website/">
+                        <h3>ASL Interpreter</h3>
+                        <p>Computer vision app enabling two-way communication between ASL and spoken language.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="project-card" href="https://aigcu.github.io/Quantum-Website/">
+                        <h3>Quantum Computing Research</h3>
+                        <p>Exploring quantum computing and developing a foundations course for GCU students.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="project-card" href="https://aigcu.github.io/EEG-Game-Website/">
+                        <h3>Brain Game (Capstone)</h3>
+                        <p>Open-source middleware bridging Emotiv EEG hardware to Unity — enabling thought-controlled gaming for people with physical disabilities.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="project-card" href="https://aigcu.github.io/Parking-Website/">
+                        <h3>Pulse Smart Parking</h3>
+                        <p>Servicing users to quickly and easily pay for parking at their favorite events.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="project-card" href="https://aigcu.github.io/Grocery-Store-Website/">
+                        <h3>Automated Grocery Store</h3>
+                        <p>An Automated Grocery Store for students to purchase groceries remotely and have them ready for pick-up.</p>
+                        <span class="more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!--Connect-->
+        <section class="section section-alt" id="connect">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-label">Connect</span>
+                    <h2>Find us online</h2>
+                    <p>Questions, ideas, or want to get involved? Reach out on any of these.</p>
+                </div>
+                <div class="connect-grid">
+                    <a class="connect-card" href="https://discord.gg/ErnMWUP36E" target="_blank" rel="noopener">
+                        <i class="fab fa-discord" aria-hidden="true"></i>
+                        <div><strong>Discord</strong><span>CAIR</span></div>
+                    </a>
+                    <a class="connect-card" href="https://www.instagram.com/cairgcu/" target="_blank" rel="noopener">
+                        <i class="fab fa-instagram" aria-hidden="true"></i>
+                        <div><strong>Instagram</strong><span>@CAIRGCU</span></div>
+                    </a>
+                    <a class="connect-card" href="https://www.linkedin.com/company/cair-canyon-artificial-intelligence-research/" target="_blank" rel="noopener">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                        <div><strong>LinkedIn</strong><span>@CAIR</span></div>
+                    </a>
+                    <a class="connect-card" href="mailto:help@aigcu.org">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <div><strong>Email</strong><span>help@aigcu.org</span></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!--Reading List-->
+        <section class="section" id="readinglist">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-label">Reading list</span>
+                    <h2>Resources we recommend</h2>
+                    <p>Libraries, examples and tutorials to get started with modern AI.</p>
+                </div>
+                <div class="reading-list">
                     <script src="https://gist.github.com/Ronsor/13cc8f0e588dbfeecb9a8686b97d7bd9.js"></script>
                 </div>
+            </div>
+        </section>
+
+        <!--Leadership-->
+        <section class="section section-alt" id="leadership">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-label">Leadership</span>
+                    <h2>Meet the team</h2>
                 </div>
 
-                <!--Leadership-->
-                <div class="container" id="leadership">
-                    <h2 class="pt-5 main">Leadership</h2>
-                    <div class="row main mt-5">
-                    <div class="col-10 col-md-4 mb-5 mx-auto">
-                        <div class="card-deck">
-                            <div class="card rounded">
-                                <img class="card-img-top" src="images/JosephLoptoko.jpg">
-                                <div class="card-body">
-                                  <h5 class="card-title text-center"><strong>President</strong></h5>
-                                  <p class="card-text text-center">Joseph Loptko<br>Software Development</p>
-                                  <p class="text-muted text-center">JLopotko1@my.gcu.edu</p>
-                                </div>
-                              </div>
+                <div class="team-grid">
+                    <article class="person">
+                        <img class="person-photo" src="images/JosephLoptoko.jpg" alt="Joseph Loptko" loading="lazy">
+                        <div class="person-body">
+                            <span class="person-role">President</span>
+                            <h3>Joseph Loptko</h3>
+                            <p class="person-dept">Software Development</p>
+                            <a class="person-email" href="mailto:JLopotko1@my.gcu.edu"><i class="fas fa-envelope" aria-hidden="true"></i>JLopotko1@my.gcu.edu</a>
                         </div>
-                    </div>
-                    <div class="col-10 col-md-4 mb-5 mx-auto">
-                        <div class="card-deck">
-                            <div class="card">
-                                <img class="card-img-top" src="images/StylianosRegas.jpg">
-                                <div class="card-body">
-                                  <h5 class="card-title text-center"><strong>Vice President</strong></h5>
-                                  <p class="card-text text-center">Stylianos Regas<br>Computer Science</p>
-                                  <p class="text-muted text-center">SRegas@my.gcu.edu</p>
-                                </div>
-                              </div>
+                    </article>
+                    <article class="person">
+                        <img class="person-photo" src="images/StylianosRegas.jpg" alt="Stylianos Regas" loading="lazy">
+                        <div class="person-body">
+                            <span class="person-role">Vice President</span>
+                            <h3>Stylianos Regas</h3>
+                            <p class="person-dept">Computer Science</p>
+                            <a class="person-email" href="mailto:SRegas@my.gcu.edu"><i class="fas fa-envelope" aria-hidden="true"></i>SRegas@my.gcu.edu</a>
                         </div>
-                    </div>
-
-                    
-                    <div class="col-10 col-md-4 mb-5 mx-auto">
-                        <div class="card-deck">
-                            <div class="card">
-                                <img class="card-img-top" src="images/JorgeSalazar.jpg">
-                                <div class="card-body">
-                                  <h5 class="card-title text-center"><strong>Director of Operations</strong></h5>
-                                  <p class="card-text text-center">Jorge Salazar<br>Computer Science</p>
-                                  <p class="text-muted text-center">JSalazar76@my.gcu.edu</p>
-                                </div>
-                              </div>
+                    </article>
+                    <article class="person">
+                        <img class="person-photo" src="images/JorgeSalazar.jpg" alt="Jorge Salazar" loading="lazy">
+                        <div class="person-body">
+                            <span class="person-role">Director of Operations</span>
+                            <h3>Jorge Salazar</h3>
+                            <p class="person-dept">Computer Science</p>
+                            <a class="person-email" href="mailto:JSalazar76@my.gcu.edu"><i class="fas fa-envelope" aria-hidden="true"></i>JSalazar76@my.gcu.edu</a>
                         </div>
-                    </div> 
-                    <!----
-                    <div class="col-10 col-md-4 mb-5 mx-auto">
-                      <div class="card-deck">
-                          <div class="card">
-                              <img class="card-img-top" src="images/SiennaCommare.PNG">
-                              <div class="card-body">
-                                <h5 class="card-title text-center"><strong>CFO</strong></h5>
-                                <p class="card-text text-center">Sienna Commare<br>Business/Engineering</p>
-                                <p class="text-muted text-center">SCommare@my.gcu.edu</p>
-                              </div>
-                            </div>
-                      </div>
-                  </div>
-                -->
-                <!--Advisors-->
-                        <div class="col-10 col-md-4 mb-5 mx-auto">
-                            <div class="card-deck">
-                                <div class="card">
-                                    <img class="card-img-top" src="images/Dave-min.jpg">
-                                    <div class="card-body">
-                                      <h5 class="card-title text-center"><strong>Head Advisor</strong></h5>
-                                      <p class="card-text text-center">David Demland<br>Faculty</p>
-                                      <p class="text-muted text-center">David.Demland@gcu.edu</p>
-                                    </div>
-                                  </div>
-                            </div>
-                        </div>
-                        <div class="col-10 col-md-4 mb-5 mx-auto">
-                            <div class="card-deck">
-                              <div class="card">
-                                  <!--<img class="card-img-top" src="images/person.png">-->
-                                  <div class="card-body">
-                                    <h5 class="card-title text-center"><strong>Advisor</strong></h5>
-                                    <p class="card-text text-center">Robert Loy <br>Faculty</p>
-                                    <p class="text-muted text-center">Robert.Loy@gcu.edu</p>
-                                  </div>
-                                </div>
-                          </div>
-                          <div class="card-deck mt-4">
-                            <div class="card">
-                                <!--<img class="card-img-top photo" src="images/person.png">-->
-
-                                <div class="card-body">
-                                  <h5 class="card-title text-center"><strong>Advisor</strong></h5>
-                                  <p class="card-text text-center">Joseph Urbaszewski <br>Faculty</p>
-                                  <p class="text-muted text-center" style="font-size: 1.05em;">Joseph.Urbaszewski@gcu.edu</p>
-                                </div>
-                              </div>
-                        </div>
-                        </div>
-                        <div class="col-10 col-md-4 mb-5 mx-auto mt-4">
-                            
-                        </div>  
-                        
-                    </div>
-
-                <div class="container text-center">
-                    <div class="row">
-                        <p class="footer">&copy 2023-2024 - CAIR</p>
-                    </div>
+                    </article>
                 </div>
-    
-   <!--JQuery-->      
-    <script src="jquery.js"></script>
-    <!--Owl Carousel-->
-    <script src="owl.carousel.min.js"></script>
-    <!--Popper-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
-    <!--Bootstrap-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>  
-    <!--Threejs-->
-    <script src="http://threejs.org/examples/js/libs/stats.min.js"></script>
-    <!--JS file-->
-    <script src="app.js"></script>
+
+                <h3 class="team-subhead">Faculty advisors</h3>
+                <div class="team-grid">
+                    <article class="person">
+                        <img class="person-photo" src="images/Dave-min.jpg" alt="David Demland" loading="lazy">
+                        <div class="person-body">
+                            <span class="person-role">Head Advisor</span>
+                            <h3>David Demland</h3>
+                            <p class="person-dept">Faculty</p>
+                            <a class="person-email" href="mailto:David.Demland@gcu.edu"><i class="fas fa-envelope" aria-hidden="true"></i>David.Demland@gcu.edu</a>
+                        </div>
+                    </article>
+                    <article class="person">
+                        <div class="person-initials" aria-hidden="true">RL</div>
+                        <div class="person-body">
+                            <span class="person-role">Advisor</span>
+                            <h3>Robert Loy</h3>
+                            <p class="person-dept">Faculty</p>
+                            <a class="person-email" href="mailto:Robert.Loy@gcu.edu"><i class="fas fa-envelope" aria-hidden="true"></i>Robert.Loy@gcu.edu</a>
+                        </div>
+                    </article>
+                    <article class="person">
+                        <div class="person-initials" aria-hidden="true">JU</div>
+                        <div class="person-body">
+                            <span class="person-role">Advisor</span>
+                            <h3>Joseph Urbaszewski</h3>
+                            <p class="person-dept">Faculty</p>
+                            <a class="person-email" href="mailto:Joseph.Urbaszewski@gcu.edu"><i class="fas fa-envelope" aria-hidden="true"></i>Joseph.Urbaszewski@gcu.edu</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!--Join CTA-->
+        <section class="section">
+            <div class="container">
+                <div class="cta-banner">
+                    <div>
+                        <h2>Ready to build with us?</h2>
+                        <p>Fill out the interest form to get started.</p>
+                    </div>
+                    <a class="btn btn-primary" href="https://forms.gle/1vcKN7GQYzRWtrHHA" target="_blank" rel="noopener">Join CAIR <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--Footer-->
+    <footer class="site-footer">
+        <div class="container">
+            <img src="images/whiteLogo.png" alt="CAIR">
+            <span>&copy; 2023–<span id="year">2026</span> Canyon AI Research Lab</span>
+            <div class="footer-social">
+                <a href="https://discord.gg/ErnMWUP36E" target="_blank" rel="noopener" aria-label="Discord"><i class="fab fa-discord"></i></a>
+                <a href="https://www.instagram.com/cairgcu/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/cair-canyon-artificial-intelligence-research/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:help@aigcu.org" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js?v=3"></script>
 </body>
 </html>
